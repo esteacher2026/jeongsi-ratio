@@ -1,0 +1,14 @@
+# 게시에 필요한 파일만 올린다. README·순서표·주소 목록·저장한 화면은 올리지 않는다
+/*
+!/.github/
+!/.gitignore
+!/build.py
+!/collect.py
+!/ratio_page.py
+!/settings.json
+!/template.html
+!/universities.json
+!/data/
+/data/*
+!/data/final2026.json
+__pycache__/

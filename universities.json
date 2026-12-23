@@ -1,0 +1,3788 @@
+[
+ {
+  "id": "u001",
+  "name": "건양대학교(대전·논산)",
+  "region": "충남",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.konyang.ac.kr/ipsi/index.do",
+  "guns": "가나다",
+  "open": "2027-01-04T00:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "건양대학교"
+  ],
+  "apply": [
+   "진학사어플라이(https://www.jinhak.com)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10100721.html"
+  },
+  "regions": [
+   "충남",
+   "대전"
+  ]
+ },
+ {
+  "id": "u003",
+  "name": "공주교육대학교",
+  "region": "충남",
+  "founder": "국공립",
+  "admissionUrl": "https://www.gjue.ac.kr/html/ipsi/index.html",
+  "guns": "나",
+  "open": "2027-01-05T10:00",
+  "close": "2027-01-07T16:00",
+  "smart": [
+   "공주교육대학교"
+  ],
+  "apply": [
+   "유웨이어플라이(www.uwayapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KYDY6L3JXYTlKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u004",
+  "name": "국립공주대학교",
+  "region": "충남",
+  "founder": "국공립",
+  "admissionUrl": "https://ipsi.kongju.ac.kr/kor",
+  "guns": "가나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "국립공주대학교"
+  ],
+  "apply": [
+   "https://www.kongju.ac.kr"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10280951.html"
+  }
+ },
+ {
+  "id": "u005",
+  "name": "금강대학교",
+  "region": "충남",
+  "founder": "사립",
+  "admissionUrl": "https://www.ggu.ac.kr/matriculation",
+  "guns": "다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T20:00",
+  "smart": [
+   "금강대학교"
+  ],
+  "apply": [
+   "유웨이어플라이(www.uwayapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOnJySnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u006",
+  "name": "나사렛대학교",
+  "region": "충남",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.kornu.ac.kr/ipsi/index.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "나사렛대학교"
+  ],
+  "apply": [
+   "유웨이어플라이(www.uwayapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOld9YTlKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u007",
+  "name": "남서울대학교",
+  "region": "충남",
+  "founder": "사립",
+  "admissionUrl": "https://www.namseoul.net/main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "남서울대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KQzphYCZNOFdKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u008",
+  "name": "단국대학교(죽전·천안)",
+  "region": "충남",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.dankook.ac.kr/jukjeon/main.html",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-06T18:00",
+  "smart": [
+   "단국대학교"
+  ],
+  "apply": [
+   "www.jinhakapply.com",
+   "진학어플라이(www.jinhakapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10420451.html"
+  },
+  "regions": [
+   "충남",
+   "경기"
+  ]
+ },
+ {
+  "id": "u009",
+  "name": "백석대학교",
+  "region": "충남",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.bu.ac.kr/main",
+  "guns": "가나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "백석대학교"
+  ],
+  "apply": [
+   "유웨이어플라이(https://www.uwayapply.com/)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOkJKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u010",
+  "name": "상명대학교(서울·천안)",
+  "region": "충남",
+  "founder": "사립",
+  "admissionUrl": "https://admission.smu.ac.kr/iphak_home.html",
+  "guns": "가나",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "상명대학교",
+   "상명대학교(천안)",
+   "상명대학교(서울)"
+  ],
+  "apply": [
+   "http://admission.smu.ac.kr / www.uwayapply.com",
+   "㈜유웨이어플라이(https://www.uwayapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KYX0wVyU6TSZKclc6L0otZlRm"
+  },
+  "regions": [
+   "충남",
+   "서울"
+  ]
+ },
+ {
+  "id": "u011",
+  "name": "선문대학교",
+  "region": "충남",
+  "founder": "사립",
+  "admissionUrl": "https://ilove.sunmoon.ac.kr/main.do",
+  "guns": "나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T19:00",
+  "smart": [
+   "선문대학교"
+  ],
+  "apply": [
+   "http://www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KV2FhTVc6JkpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u012",
+  "name": "세한대학교(당진·영암)",
+  "region": "충남",
+  "founder": "사립",
+  "admissionUrl": "https://apply.sehan.ac.kr/apply/",
+  "guns": "가나",
+  "open": "2027-01-04T00:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "세한대학교"
+  ],
+  "apply": [
+   "www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://apply.sehan.ac.kr/apply/resource/jsp/ssoindex.jsp?gnb=10&pgId=SADASEAM11"
+  },
+  "regions": [
+   "충남",
+   "전남"
+  ]
+ },
+ {
+  "id": "u013",
+  "name": "순천향대학교",
+  "region": "충남",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.sch.ac.kr/main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T19:00",
+  "smart": [
+   "순천향대학교"
+  ],
+  "apply": [
+   "www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KfEwmSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u015",
+  "name": "중부대학교(금산·고양)",
+  "region": "충남",
+  "founder": "사립",
+  "admissionUrl": "https://www.joongbu.ac.kr/index.es?sid=a6",
+  "guns": "가나다",
+  "open": "2027-01-04T00:00",
+  "close": "2027-01-07T23:59",
+  "smart": [
+   "중부대학교"
+  ],
+  "apply": [
+   "진학사(www.jinhakapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11310871.html"
+  },
+  "regions": [
+   "충남",
+   "경기"
+  ]
+ },
+ {
+  "id": "u016",
+  "name": "청운대학교(홍성·인천)",
+  "region": "충남",
+  "founder": "사립",
+  "admissionUrl": "https://enter.chungwoon.ac.kr/enter/index.do",
+  "guns": "가",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T19:00",
+  "smart": [
+   "청운대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KV2FhTnJXOnxMSnJXOi9KLWZUZg=="
+  },
+  "regions": [
+   "충남",
+   "인천"
+  ]
+ },
+ {
+  "id": "u017",
+  "name": "한국기술교육대학교",
+  "region": "충남",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.koreatech.ac.kr/main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T19:00",
+  "smart": [
+   "한국기술교육대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KfExgMDhgfWE5SnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u019",
+  "name": "한서대학교",
+  "region": "충남",
+  "founder": "사립",
+  "admissionUrl": "https://helper.hanseo.ac.kr/html/kr/index.html",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "한서대학교"
+  ],
+  "apply": [
+   "http://www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11600801.html"
+  }
+ },
+ {
+  "id": "u020",
+  "name": "호서대학교",
+  "region": "충남",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.hoseo.ac.kr/main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "호서대학교"
+  ],
+  "apply": [
+   "http://www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KYWAmYXxKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u022",
+  "name": "국립한밭대학교",
+  "region": "대전",
+  "founder": "국공립",
+  "admissionUrl": "https://www.hanbat.ac.kr/admission/",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "국립한밭대학교"
+  ],
+  "apply": [
+   "https://apply.jinhakapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio30040831.html"
+  }
+ },
+ {
+  "id": "u023",
+  "name": "대전대학교",
+  "region": "대전",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.dju.ac.kr/enter/html/main/main.asp",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T20:00",
+  "smart": [
+   "대전대학교"
+  ],
+  "apply": [
+   "https://ipsi.dju.ac.kr, 진학어플라이(www.jinhakapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10500941.html"
+  }
+ },
+ {
+  "id": "u209",
+  "name": "대전신학대학교",
+  "region": "대전",
+  "founder": "사립",
+  "admissionUrl": "https://www.daejeon.ac.kr/contents_new/contents_200.php",
+  "guns": "다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "대전신학대학교"
+  ],
+  "apply": [
+   "www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": ""
+  }
+ },
+ {
+  "id": "u025",
+  "name": "목원대학교",
+  "region": "대전",
+  "founder": "사립",
+  "admissionUrl": "https://enter.mokwon.ac.kr/enter/",
+  "guns": "가나다",
+  "open": "2027-01-04",
+  "close": "2027-01-07T21:00",
+  "smart": [
+   "목원대학교"
+  ],
+  "apply": [
+   "www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10670691.html"
+  }
+ },
+ {
+  "id": "u026",
+  "name": "배재대학교",
+  "region": "대전",
+  "founder": "사립",
+  "admissionUrl": "https://enter.pcu.ac.kr/enter",
+  "guns": "가나다",
+  "open": "2027-01-04T00:00",
+  "close": "2027-01-07T21:00",
+  "smart": [
+   "배재대학교"
+  ],
+  "apply": [
+   "유웨이어플라이(www.uwayapply.com), 진학사(www.jinhakapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOkxpSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u027",
+  "name": "우송대학교",
+  "region": "대전",
+  "founder": "사립",
+  "admissionUrl": "https://ent.wsu.ac.kr/main/index.jsp",
+  "guns": "가나다",
+  "open": "2027-01-04",
+  "close": "2027-01-07T19:00",
+  "smart": [
+   "우송대학교"
+  ],
+  "apply": [
+   "유웨이어플라이(www.uwayapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KcldhJmFhTkpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u028",
+  "name": "을지대학교(대전·성남·의정부)",
+  "region": "대전",
+  "founder": "사립",
+  "admissionUrl": "https://admission.eulji.ac.kr/",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "을지대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11190611.html"
+  },
+  "regions": [
+   "대전",
+   "경기"
+  ]
+ },
+ {
+  "id": "u029",
+  "name": "충남대학교",
+  "region": "대전",
+  "founder": "국공립",
+  "admissionUrl": "https://ipsi.cnu.ac.kr/intro.html",
+  "guns": "가나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "충남대학교"
+  ],
+  "apply": [
+   "www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11400421.html"
+  }
+ },
+ {
+  "id": "u030",
+  "name": "한국과학기술원",
+  "region": "대전",
+  "founder": "국공립",
+  "admissionUrl": "https://admission.kaist.ac.kr/undergraduate",
+  "guns": "",
+  "open": "",
+  "close": "",
+  "smart": [
+   "한국과학기술원"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/SmZKMCYlODlKXiUmOiZKLWZUZg=="
+  }
+ },
+ {
+  "id": "u031",
+  "name": "한국침례신학대학교",
+  "region": "대전",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.kbtus.ac.kr/ipsi/Main.do",
+  "guns": "다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-06T18:00",
+  "smart": [
+   "침례신학대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KJjowQjlKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u032",
+  "name": "한남대학교",
+  "region": "대전",
+  "founder": "사립",
+  "admissionUrl": "https://ibsi.hannam.ac.kr/adms5/main/index.asp",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T19:00",
+  "smart": [
+   "한남대학교"
+  ],
+  "apply": [
+   "진학어플라이(www.jinhakapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11560811.html"
+  }
+ },
+ {
+  "id": "u033",
+  "name": "고려대학교(세종)",
+  "region": "세종",
+  "founder": "사립",
+  "admissionUrl": "https://oku.korea.ac.kr/sejong/index.do",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "고려대학교(세종)"
+  ],
+  "apply": [
+   "www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KcldhL2AmOzhgfWE5SnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u034",
+  "name": "대전가톨릭대학교",
+  "region": "세종",
+  "founder": "사립",
+  "admissionUrl": "https://www.dcatholic.ac.kr/univ/s2/college.php",
+  "guns": "가",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-06T17:00",
+  "smart": [
+   "대전가톨릭대학교"
+  ],
+  "apply": [
+   "http://www.dcatholic.ac.kr/"
+  ],
+  "ratio": {
+   "2026": ""
+  }
+ },
+ {
+  "id": "u035",
+  "name": "홍익대학교(세종)",
+  "region": "세종",
+  "founder": "사립",
+  "admissionUrl": "https://admission.hongik.ac.kr/main",
+  "guns": "나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "홍익대학교(세종)"
+  ],
+  "apply": [
+   "(주)진학어플라이"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11720772.html"
+  }
+ },
+ {
+  "id": "u036",
+  "name": "가톨릭꽃동네대학교",
+  "region": "충북",
+  "founder": "사립",
+  "admissionUrl": "https://www.kkot.ac.kr/ipsi/main/view",
+  "guns": "나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T21:00",
+  "smart": [
+   "가톨릭꽃동네대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KMGE5OUpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u037",
+  "name": "건국대학교(글로컬)",
+  "region": "충북",
+  "founder": "사립",
+  "admissionUrl": "https://enter.kku.ac.kr/intro/",
+  "guns": "다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T19:00",
+  "smart": [
+   "건국대학교(글로컬)"
+  ],
+  "apply": [
+   "https://www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10091121.html"
+  }
+ },
+ {
+  "id": "u039",
+  "name": "국립한국교통대학교",
+  "region": "충북",
+  "founder": "국공립",
+  "admissionUrl": "https://www.ut.ac.kr/ipsi/index.do",
+  "guns": "가다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "국립한국교통대학교"
+  ],
+  "apply": [
+   "진학어플라이(https://www.jinhakapply.com/)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio30150571.html"
+  },
+  "regions": [
+   "충북",
+   "경기"
+  ]
+ },
+ {
+  "id": "u040",
+  "name": "극동대학교",
+  "region": "충북",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.kdu.ac.kr/ipsi/main.do",
+  "guns": "나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "극동대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOlY5SnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u041",
+  "name": "서원대학교",
+  "region": "충북",
+  "founder": "사립",
+  "admissionUrl": "https://www.seowon.ac.kr/iphak/index.do",
+  "guns": "나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T21:00",
+  "smart": [
+   "서원대학교"
+  ],
+  "apply": [
+   "진학어플라이(https://www.jinhakapply.com/)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10880541.html"
+  }
+ },
+ {
+  "id": "u042",
+  "name": "세명대학교",
+  "region": "충북",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.semyung.ac.kr/",
+  "guns": "나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T22:00",
+  "smart": [
+   "세명대학교"
+  ],
+  "apply": [
+   "① http://www.uwayapply.com\n② http://www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5Kclc6Yk1gJkpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u044",
+  "name": "유원대학교(영동·아산)",
+  "region": "충북",
+  "founder": "사립",
+  "admissionUrl": "https://www.u1.ac.kr/ipsi/main.do",
+  "guns": "가다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T22:00",
+  "smart": [
+   "유원대학교"
+  ],
+  "apply": [
+   "https://www.jinhakapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ipsi.u1.ac.kr/ipsi/competition/type02-ratio.do",
+   "2027": "https://ipsi.u1.ac.kr/ipsi/competition/type02-ratio.do"
+  },
+  "regions": [
+   "충북",
+   "충남"
+  ],
+  "collect": false
+ },
+ {
+  "id": "u045",
+  "name": "중원대학교",
+  "region": "충북",
+  "founder": "사립",
+  "admissionUrl": "http://ipsi.jwu.ac.kr/site/siteView.jwu",
+  "guns": "가",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "중원대학교"
+  ],
+  "apply": [
+   "https://www.jinhakapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11920231.html"
+  }
+ },
+ {
+  "id": "u046",
+  "name": "청주교육대학교",
+  "region": "충북",
+  "founder": "국공립",
+  "admissionUrl": "https://www.cje.ac.kr/ipsi/",
+  "guns": "나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "청주교육대학교"
+  ],
+  "apply": [
+   "https://apply.jinhakapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio20100311.html"
+  }
+ },
+ {
+  "id": "u047",
+  "name": "청주대학교",
+  "region": "충북",
+  "founder": "사립",
+  "admissionUrl": "https://www.cju.ac.kr/ipsi/index.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T21:00",
+  "smart": [
+   "청주대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOi9yV2FgfExKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u048",
+  "name": "충북대학교",
+  "region": "충북",
+  "founder": "국공립",
+  "admissionUrl": "https://ipsi.chungbuk.ac.kr/",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T19:00",
+  "smart": [
+   "충북대학교"
+  ],
+  "apply": [
+   "http://www.chungbuk.ac.kr 또는 https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11410901.html"
+  }
+ },
+ {
+  "id": "u049",
+  "name": "한국교원대학교",
+  "region": "충북",
+  "founder": "국공립",
+  "admissionUrl": "https://www.knue.ac.kr/ipsi_intro/index.jsp",
+  "guns": "가",
+  "open": "2027-01-05T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "한국교원대학교"
+  ],
+  "apply": [
+   "http://www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11480361.html"
+  }
+ },
+ {
+  "id": "u050",
+  "name": "가톨릭대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.catholic.ac.kr/main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "가톨릭대학교"
+  ],
+  "apply": [
+   "http://ipsi.catholic.ac.kr 또는 www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KTCVDYXwwOExKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u051",
+  "name": "감리교신학대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://www.mtu.ac.kr/mtu/contents/view.do?mId=175",
+  "guns": "나",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "감리교신학대학교"
+  ],
+  "apply": [
+   "www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": ""
+  }
+ },
+ {
+  "id": "u052",
+  "name": "강서대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://entrance.gangseo.ac.kr/kcui/mainService",
+  "guns": "나다",
+  "open": "2027-01-04",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "강서대학교"
+  ],
+  "apply": [
+   "jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10360701.html"
+  }
+ },
+ {
+  "id": "u053",
+  "name": "건국대학교(서울)",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://enter.konkuk.ac.kr/main.do",
+  "guns": "가나다",
+  "open": "2027-01-05T10:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "건국대학교 서울캠퍼스",
+   "건국대학교(서울)",
+   "건국대학교"
+  ],
+  "apply": [
+   "진학어플라이(www.jinhakapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10080331.html"
+  }
+ },
+ {
+  "id": "u055",
+  "name": "경희대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://iphak.khu.ac.kr/mainIntro/introhtml.do",
+  "guns": "가나",
+  "open": "2027-01-05T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "경희대학교"
+  ],
+  "apply": [
+   "http://www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOnw5SnJXOi9KLWZUZg=="
+  },
+  "regions": [
+   "서울",
+   "경기"
+  ]
+ },
+ {
+  "id": "u056",
+  "name": "고려대학교(서울)",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://oku.korea.ac.kr/oku/index.do",
+  "guns": "가",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-06T18:00",
+  "smart": [
+   "고려대학교(안암)"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOGB9YTlKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u057",
+  "name": "광운대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://iphak.kw.ac.kr/intro.php",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "광운대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KTjlKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u058",
+  "name": "국민대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://admission.kookmin.ac.kr/main.php",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "국민대학교"
+  ],
+  "apply": [
+   "유웨이어플라이(www.uwayapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KVyVNOWFhOUpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u059",
+  "name": "덕성여자대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://enter.duksung.ac.kr/main.php",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "덕성여자대학교"
+  ],
+  "apply": [
+   "(주)진학어플라이(www.jinhakapply.com): 1544-7715"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10530571.html"
+  }
+ },
+ {
+  "id": "u060",
+  "name": "동국대학교(서울)",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.dongguk.edu/admission/html/main/main.asp",
+  "guns": "가나다",
+  "open": "2027-01-05T10:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "동국대학교(서울)"
+  ],
+  "apply": [
+   "www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10550471.html"
+  }
+ },
+ {
+  "id": "u061",
+  "name": "동덕여자대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.dongduk.ac.kr/ipsi/main/index.do",
+  "guns": "가나다",
+  "open": "2027-01-04T11:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "동덕여자대학교"
+  ],
+  "apply": [
+   "유웨이어플라이(uwayapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOTpWcldhVkpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u062",
+  "name": "명지대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://iphak.mju.ac.kr/main/index.php",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "명지대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10650671.html"
+  }
+ },
+ {
+  "id": "u063",
+  "name": "삼육대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "http://ipsi.syu.ac.kr/2016_syu/main/main.asp",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "삼육대학교"
+  ],
+  "apply": [
+   "진학어플라이(www.jinhakapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10760641.html"
+  }
+ },
+ {
+  "id": "u065",
+  "name": "서강대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://admission.sogang.ac.kr/enter/html/main/index.asp#firstPage",
+  "guns": "나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "서강대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio12050441.html"
+  }
+ },
+ {
+  "id": "u066",
+  "name": "서경대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://go.skuniv.ac.kr/#main",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "서경대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10810611.html"
+  }
+ },
+ {
+  "id": "u067",
+  "name": "서울과학기술대학교",
+  "region": "서울",
+  "founder": "국공립",
+  "admissionUrl": "https://admission.seoultech.ac.kr/index.do",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "서울과학기술대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KMDpXJkpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u068",
+  "name": "서울교육대학교",
+  "region": "서울",
+  "founder": "국공립",
+  "admissionUrl": "https://admission.snue.ac.kr/admission/main.do",
+  "guns": "나",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "서울교육대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com (㈜유웨이어플라이)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KYDpXJkpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u069",
+  "name": "서울기독대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://www.scu.ac.kr/entrance/recruit_2018.php",
+  "guns": "나",
+  "open": "2027-01-04",
+  "close": "2027-01-07",
+  "smart": [
+   "서울기독대학교"
+  ],
+  "apply": [
+   "진학어플라이(www.jinhakapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10520521.html"
+  }
+ },
+ {
+  "id": "u070",
+  "name": "서울대학교",
+  "region": "서울",
+  "founder": "국공립",
+  "admissionUrl": "https://admission.snu.ac.kr/index.html",
+  "guns": "나",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-06T18:00",
+  "smart": [
+   "서울대학교"
+  ],
+  "apply": [
+   "진학어플라이 또는 유웨이어플라이"
+  ],
+  "ratio": {
+   "2026": "",
+   "2027": "https://admission.snu.ac.kr/materials/stats/competition_rate"
+  },
+  "collect": false
+ },
+ {
+  "id": "u071",
+  "name": "서울시립대학교",
+  "region": "서울",
+  "founder": "국공립",
+  "admissionUrl": "https://admission.uos.ac.kr/admissionNew/main.do",
+  "guns": "가나",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-06T18:00",
+  "smart": [
+   "서울시립대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KJmE6SnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u072",
+  "name": "서울여자대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://admission.swu.ac.kr/main.php",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "서울여자대학교"
+  ],
+  "apply": [
+   "www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10860661.html"
+  }
+ },
+ {
+  "id": "u073",
+  "name": "서울한영대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.shyu.ac.kr/fro_end/html/main/",
+  "guns": "나",
+  "open": "2027-01-04",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "서울한영대학교"
+  ],
+  "apply": [
+   "www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11660401.html"
+  }
+ },
+ {
+  "id": "u074",
+  "name": "성공회대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://enter.skhu.ac.kr/enter/index.do",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "성공회대학교"
+  ],
+  "apply": [
+   "http://www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10910461.html"
+  }
+ },
+ {
+  "id": "u075",
+  "name": "성균관대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://admission.skku.edu/admission/html/main/main.html",
+  "guns": "가나다",
+  "open": "2027-01-04",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "성균관대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10920501.html"
+  }
+ },
+ {
+  "id": "u076",
+  "name": "성신여자대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.sungshin.ac.kr/main.htm",
+  "guns": "가나다",
+  "open": "2027-01-04T11:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "성신여자대학교"
+  ],
+  "apply": [
+   "www.jinhakapply.com (㈜진학어플라이)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10930121.html"
+  }
+ },
+ {
+  "id": "u077",
+  "name": "세종대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.sejong.ac.kr/",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "세종대학교"
+  ],
+  "apply": [
+   "http://www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10950641.html"
+  }
+ },
+ {
+  "id": "u078",
+  "name": "숙명여자대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://admission.sookmyung.ac.kr/admission/html/main/main.asp",
+  "guns": "가나",
+  "open": "2027-01-05T10:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "숙명여자대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10981281.html"
+  }
+ },
+ {
+  "id": "u079",
+  "name": "숭실대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://iphak.ssu.ac.kr/",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "숭실대학교"
+  ],
+  "apply": [
+   "본교 입학처 홈페이지(admission.ssu.ac.kr)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11010721.html"
+  }
+ },
+ {
+  "id": "u080",
+  "name": "연세대학교(서울)",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://admission.yonsei.ac.kr/seoul/admission/html/main/main.asp",
+  "guns": "가나",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-06T17:00",
+  "smart": [
+   "연세대학교(서울)"
+  ],
+  "apply": [
+   "인터넷 원서접수(대행사이트는 연세대학교 입학처 홈페이지에서 안내 예정)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11080721.html"
+  }
+ },
+ {
+  "id": "u082",
+  "name": "이화여자대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://admission.ewha.ac.kr/admission/html/main/intro.asp",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-06T17:00",
+  "smart": [
+   "이화여자대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11201731.html"
+  }
+ },
+ {
+  "id": "u083",
+  "name": "장로회신학대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://www.puts.ac.kr/ipsi/db/db_admission_v1/",
+  "guns": "나다",
+  "open": "2027-01-04",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "장로회신학대학교"
+  ],
+  "apply": [
+   "http://www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KJjBMaUpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u084",
+  "name": "중앙대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://admission.cau.ac.kr/main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "중앙대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOjhMSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u085",
+  "name": "총신대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://admission.csu.ac.kr/",
+  "guns": "가다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "총신대학교"
+  ],
+  "apply": [
+   "유웨이어플라이(uwayapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KVyV8JnJXYXxMSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u086",
+  "name": "추계예술대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://enter.chugye.ac.kr/main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "추계예술대학교"
+  ],
+  "apply": [
+   "(주)유웨이어플라이(www.uwayapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KYGJyOnxMSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u088",
+  "name": "한국성서대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.bible.ac.kr/",
+  "guns": "다",
+  "open": "2027-01-04",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "한국성서대학교"
+  ],
+  "apply": [
+   "진학어플라이"
+  ],
+  "ratio": {
+   "2026": "https://ipsi.bible.ac.kr/summary/Summary2023j.aspx",
+   "2027": "https://ipsi.bible.ac.kr/summary/Summary2023j.aspx"
+  }
+ },
+ {
+  "id": "u090",
+  "name": "한국외국어대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://adms.hufs.ac.kr/index.do",
+  "guns": "가나다",
+  "open": "2027-01-05T10:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "한국외국어대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KJmg6fEpyVzovSi1mVGY="
+  },
+  "regions": [
+   "서울",
+   "경기"
+  ]
+ },
+ {
+  "id": "u091",
+  "name": "한국체육대학교",
+  "region": "서울",
+  "founder": "국공립",
+  "admissionUrl": "https://ipsi.knsu.ac.kr/ipsi/index.do",
+  "guns": "가",
+  "open": "2027-01-05T09:00",
+  "close": "2027-01-07T16:00",
+  "smart": [
+   "한국체육대학교"
+  ],
+  "apply": [
+   "진학어플라이(www.jinhakapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11530401.html"
+  }
+ },
+ {
+  "id": "u092",
+  "name": "한성대학교",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://enter.hansung.ac.kr/?m1=home",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "한성대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5Kclc6Jlc4fEpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u093",
+  "name": "한양대학교(서울)",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://go.hanyang.ac.kr/gate.do",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "한양대학교(서울)"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11640511.html"
+  }
+ },
+ {
+  "id": "u094",
+  "name": "홍익대학교(서울)",
+  "region": "서울",
+  "founder": "사립",
+  "admissionUrl": "https://admission.hongik.ac.kr/main",
+  "guns": "나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "홍익대학교(서울)"
+  ],
+  "apply": [
+   "(주)진학어플라이"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11720771.html"
+  }
+ },
+ {
+  "id": "u095",
+  "name": "가천대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://admission.gachon.ac.kr/admission/html/main/main.asp",
+  "guns": "가나다",
+  "open": "2027-01-04",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "가천대학교"
+  ],
+  "apply": [
+   "https://apply.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10190591.html"
+  }
+ },
+ {
+  "id": "u096",
+  "name": "강남대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://admission.kangnam.ac.kr/main.htm",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "강남대학교"
+  ],
+  "apply": [
+   "http://admission.kangnam.ac.kr"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KTThXclc4OUpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u054",
+  "name": "경기대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://enter.kyonggi.ac.kr/index.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "경기대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KJXJyV2FiOUpyVzovSi1mVGY="
+  },
+  "regions": [
+   "경기",
+   "서울"
+  ]
+ },
+ {
+  "id": "u024",
+  "name": "대진대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://admission.daejin.ac.kr/main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "대진대학교"
+  ],
+  "apply": [
+   "http://www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KVyUvYDhWSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u099",
+  "name": "루터대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "http://ltu-admission.ac.kr/index_.html",
+  "guns": "다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "루터대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOjBDSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u100",
+  "name": "서울신학대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.stu.ac.kr/",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "서울신학대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOjAmSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u101",
+  "name": "서울장신대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://www.sjs.ac.kr/admission/main/index.php",
+  "guns": "다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T23:59",
+  "smart": [
+   "서울장신대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KVyUmclc4L0M6YWAmSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u102",
+  "name": "성결대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://www.sungkyul.ac.kr/ipsi/index.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "성결대학교"
+  ],
+  "apply": [
+   "https://ipsi.sungkyul.ac.kr/, https://www.jinhakapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10900691.html"
+  }
+ },
+ {
+  "id": "u103",
+  "name": "수원가톨릭대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://www.suwoncatholic.ac.kr/page/05_enter/enter_01.php",
+  "guns": "가",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-06T17:00",
+  "smart": [
+   "수원가톨릭대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": ""
+  }
+ },
+ {
+  "id": "u104",
+  "name": "수원대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.suwon.ac.kr/",
+  "guns": "나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "수원대학교"
+  ],
+  "apply": [
+   "진학사 (https://www.jinhak.com/)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10970421.html"
+  }
+ },
+ {
+  "id": "u105",
+  "name": "신한대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.shinhan.ac.kr/",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T23:59",
+  "smart": [
+   "신한대학교"
+  ],
+  "apply": [
+   "https://www.jinhakapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11870691.html"
+  }
+ },
+ {
+  "id": "u106",
+  "name": "아신대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://www.acts.ac.kr/admission/design/index.asp",
+  "guns": "나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "아신대학교"
+  ],
+  "apply": [
+   "유웨이어플라이 (https://www.uwayapply.com/)"
+  ],
+  "ratio": {
+   "2026": ""
+  }
+ },
+ {
+  "id": "u107",
+  "name": "아주대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://www.iajou.ac.kr/main/",
+  "guns": "나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "아주대학교"
+  ],
+  "apply": [
+   "https://apply.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11040651.html"
+  }
+ },
+ {
+  "id": "u108",
+  "name": "안양대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://enter.anyang.ac.kr/main",
+  "guns": "나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "안양대학교"
+  ],
+  "apply": [
+   "www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5Kclc4Ylc4SnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u110",
+  "name": "용인대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.yongin.ac.kr/index.do",
+  "guns": "나",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "용인대학교"
+  ],
+  "apply": [
+   "유웨이어플라이(https://wwwsub.uwayapply.com/)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KVyVyV2FiSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u111",
+  "name": "중앙승가대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://admission.sangha.ac.kr/SANGHA/?ACT=ADMISSION_FRESH&FOR",
+  "guns": "나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T16:00",
+  "smart": [
+   "중앙승가대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": ""
+  }
+ },
+ {
+  "id": "u112",
+  "name": "차의과학대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://admission.cha.ac.kr/",
+  "guns": "나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "차 의과학대학교"
+  ],
+  "apply": [
+   "유웨이어플라이 (https://www.uwayapply.com/)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOHxMSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u113",
+  "name": "칼빈대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "http://www.calvin.ac.kr/iphak/index.do?brd_mgrno=0&menu_no=1075",
+  "guns": "다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T16:00",
+  "smart": [
+   "칼빈대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KVyVEQzhMSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u114",
+  "name": "평택대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://entrance.ptu.ac.kr/entrance/index.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "평택대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOjBpSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u115",
+  "name": "한경국립대학교",
+  "region": "경기",
+  "founder": "국공립",
+  "admissionUrl": "https://ipsi.hknu.ac.kr/",
+  "guns": "다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "한경국립대학교"
+  ],
+  "apply": [
+   "http://ipsi,hknu.ac.kr/"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio30161041.html"
+  }
+ },
+ {
+  "id": "u116",
+  "name": "한국공학대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://iphak.tukorea.ac.kr/main.htm",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "한국공학대학교"
+  ],
+  "apply": [
+   "https://apply.jinhakapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio30170641.html"
+  }
+ },
+ {
+  "id": "u117",
+  "name": "한국항공대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://ibhak.kau.ac.kr/admission/html/main/main.asp",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "한국항공대학교"
+  ],
+  "apply": [
+   "https://apply.jinhakapply.com(진학어플라이)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11540891.html"
+  }
+ },
+ {
+  "id": "u118",
+  "name": "한세대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.hansei.ac.kr/index.do",
+  "guns": "가다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "한세대학교"
+  ],
+  "apply": [
+   "유웨이어플라이 (https://www.uwayapply.com/)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KJWAmVzh8SnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u119",
+  "name": "한신대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://ent.hs.ac.kr/ipsi/main/main.asp",
+  "guns": "가다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "한신대학교"
+  ],
+  "apply": [
+   "진학어플라이(www.jinhakapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11630411.html"
+  }
+ },
+ {
+  "id": "u120",
+  "name": "한양대학교(ERICA)",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "http://goerica.hanyang.ac.kr/enter/html/main/main.asp",
+  "guns": "가나",
+  "open": "2027-01-05T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "한양대학교(ERICA)"
+  ],
+  "apply": [
+   "www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11650671.html"
+  }
+ },
+ {
+  "id": "u121",
+  "name": "협성대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://iphak.uhs.ac.kr/main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "협성대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5Kclc6Jmk6YnxKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u122",
+  "name": "화성의과학대학교",
+  "region": "경기",
+  "founder": "사립",
+  "admissionUrl": "https://www.hsmu.ac.kr/admission/contents/AMS10100000.do",
+  "guns": "다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T19:00",
+  "smart": [
+   "화성의과학대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11880411.html"
+  }
+ },
+ {
+  "id": "u123",
+  "name": "경인교육대학교",
+  "region": "인천",
+  "founder": "국공립",
+  "admissionUrl": "https://ipsi.ginue.ac.kr/ipsi/Main.do",
+  "guns": "나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "경인교육대학교"
+  ],
+  "apply": [
+   "http://www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio20060241.html"
+  }
+ },
+ {
+  "id": "u125",
+  "name": "국립인천대학교",
+  "region": "인천",
+  "founder": "국공립",
+  "admissionUrl": "https://admission.inu.ac.kr/main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "국립인천대학교"
+  ],
+  "apply": [
+   "www.jinhakapply.com, www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11230671.html"
+  }
+ },
+ {
+  "id": "u124",
+  "name": "인천가톨릭대학교",
+  "region": "인천",
+  "founder": "사립",
+  "admissionUrl": "https://admission.iccu.ac.kr/default.php",
+  "guns": "나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "인천가톨릭대학교"
+  ],
+  "apply": [
+   "진학어플라이(www.jinhakapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOkxMJUpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u126",
+  "name": "인하대학교",
+  "region": "인천",
+  "founder": "사립",
+  "admissionUrl": "https://admission.inha.ac.kr/index.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "인하대학교"
+  ],
+  "apply": [
+   "https://uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOHxXJUpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u127",
+  "name": "가톨릭관동대학교",
+  "region": "강원",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.cku.ac.kr/sites/iphak/index.do",
+  "guns": "나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T23:30",
+  "smart": [
+   "가톨릭관동대학교"
+  ],
+  "apply": [
+   "유웨이어플라이(www.uwayapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOjlMSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u208",
+  "name": "강원대학교(강릉·원주)",
+  "region": "강원",
+  "founder": "국공립",
+  "admissionUrl": "https://admission.kangwon.ac.kr/admission/main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T20:00",
+  "smart": [
+   "강원대학교(강릉,원주)",
+   "강원대학교(강릉)",
+   "강원대학교(원주)",
+   "국립강릉원주대학교"
+  ],
+  "apply": [
+   "www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOldOckpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u128",
+  "name": "강원대학교(춘천·삼척)",
+  "region": "강원",
+  "founder": "국공립",
+  "admissionUrl": "https://admission.kangwon.ac.kr/admission/main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T20:00",
+  "smart": [
+   "강원대학교(춘천,삼척)",
+   "강원대학교",
+   "강원대학교(춘천)",
+   "강원대학교(삼척)"
+  ],
+  "apply": [
+   "http://www.uwayapply.com(유웨이어플라이)",
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KV2FOclc4OUpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u097",
+  "name": "경동대학교(원주·양주)",
+  "region": "강원",
+  "founder": "사립",
+  "admissionUrl": "https://www.kduniv.ac.kr/iphak/Main.do",
+  "guns": "가나다",
+  "open": "2027-01-04",
+  "close": "2027-01-07T23:59",
+  "smart": [
+   "경동대학교"
+  ],
+  "apply": [
+   "유웨이(https://www.uwayapply.com/), 진학사(jinhakapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10140381.html"
+  },
+  "regions": [
+   "강원",
+   "경기"
+  ]
+ },
+ {
+  "id": "u129",
+  "name": "상지대학교",
+  "region": "강원",
+  "founder": "사립",
+  "admissionUrl": "https://go.sangji.ac.kr/go/index.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T22:00",
+  "smart": [
+   "상지대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KJS9yVzgmSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u130",
+  "name": "연세대학교(미래)",
+  "region": "강원",
+  "founder": "사립",
+  "admissionUrl": "https://admission.yonsei.ac.kr/mirae/admission/html/main/main.asp",
+  "guns": "가나",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "연세대학교(미래)"
+  ],
+  "apply": [
+   "www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KZiVgJldhYkpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u131",
+  "name": "춘천교육대학교",
+  "region": "강원",
+  "founder": "국공립",
+  "admissionUrl": "https://enter.cnue.ac.kr/enter/index.do",
+  "guns": "나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "춘천교육대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio20110301.html"
+  }
+ },
+ {
+  "id": "u132",
+  "name": "한라대학교",
+  "region": "강원",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.halla.ac.kr/main/main.php",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T23:59",
+  "smart": [
+   "한라대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOENDOHxKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u133",
+  "name": "한림대학교",
+  "region": "강원",
+  "founder": "사립",
+  "admissionUrl": "https://www.hallym.ac.kr/sites/admission/index.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T20:00",
+  "smart": [
+   "한림대학교"
+  ],
+  "apply": [
+   "www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KTWJDQzh8SnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u134",
+  "name": "경북대학교",
+  "region": "대구",
+  "founder": "국공립",
+  "admissionUrl": "https://ipsi1.knu.ac.kr/main/",
+  "guns": "가나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-06T18:00",
+  "smart": [
+   "경북대학교"
+  ],
+  "apply": [
+   "www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOlc5SnJXOi9KLWZUZg=="
+  },
+  "regions": [
+   "대구",
+   "경북"
+  ]
+ },
+ {
+  "id": "u135",
+  "name": "계명대학교",
+  "region": "대구",
+  "founder": "사립",
+  "admissionUrl": "https://www.gokmu.ac.kr/main.htm#none",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "계명대학교"
+  ],
+  "apply": [
+   "www.gokmu.ac.kr"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOk05SnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u136",
+  "name": "대구경북과학기술원",
+  "region": "대구",
+  "founder": "국공립",
+  "admissionUrl": "https://www.dgist.ac.kr/adm/",
+  "guns": "",
+  "open": "",
+  "close": "",
+  "smart": [
+   "대구경북과학기술원"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/SmZKMCYlclZKXiUmOiZKLWZUZg=="
+  }
+ },
+ {
+  "id": "u137",
+  "name": "대구교육대학교",
+  "region": "대구",
+  "founder": "국공립",
+  "admissionUrl": "https://admission.dnue.ac.kr/ipsi/Main.do",
+  "guns": "나",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "대구교육대학교"
+  ],
+  "apply": [
+   "www.dnue.ac.kr, www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KYDpXVkpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u138",
+  "name": "경운대학교",
+  "region": "경북",
+  "founder": "사립",
+  "admissionUrl": "https://www.ikw.ac.kr/ipsi/main.tc",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T20:00",
+  "smart": [
+   "경운대학교"
+  ],
+  "apply": [
+   "www.uwayapply.com, www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://www.ikw.ac.kr/ipsi/board/detail.tc?password=&mngNo=184&boardCategory=&viewType=sub&boardNo=329143&pageSeq=2167&mn=2417"
+  }
+ },
+ {
+  "id": "u139",
+  "name": "경일대학교",
+  "region": "경북",
+  "founder": "사립",
+  "admissionUrl": "https://ibsi.kiu.ac.kr/admission/index.htm",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "경일대학교"
+  ],
+  "apply": [
+   "유웨이어플라이(https://www.uwayapply.com)\n진학어플라이(http://www.jinhakapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://ibsi.kiu.ac.kr/ipsi_rate/rate_jungsi_real_new_251216.htm"
+  }
+ },
+ {
+  "id": "u140",
+  "name": "국립경국대학교",
+  "region": "경북",
+  "founder": "국공립",
+  "admissionUrl": "https://ipsi.gknu.ac.kr/admission/intro.htm",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T21:00",
+  "smart": [
+   "국립경국대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KcldhVlc4SnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u141",
+  "name": "국립금오공과대학교",
+  "region": "경북",
+  "founder": "국공립",
+  "admissionUrl": "https://iphak.kumoh.ac.kr/ipsi/index.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T19:00",
+  "smart": [
+   "국립금오공과대학교"
+  ],
+  "apply": [
+   "유웨이어플라이(www.uwayapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KfGFNOjlKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u142",
+  "name": "김천대학교",
+  "region": "경북",
+  "founder": "사립",
+  "admissionUrl": "https://ibhak.gimcheon.ac.kr/",
+  "guns": "가",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "김천대학교"
+  ],
+  "apply": [
+   "www.uwayapply.com / www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KV2FgfExNJXJKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u143",
+  "name": "대구가톨릭대학교",
+  "region": "경북",
+  "founder": "사립",
+  "admissionUrl": "https://ibsi.cu.ac.kr/kor.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "대구가톨릭대학교"
+  ],
+  "apply": [
+   "https://apply.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10460951.html"
+  }
+ },
+ {
+  "id": "u144",
+  "name": "대구대학교",
+  "region": "경북",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.daegu.ac.kr/kor",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "대구대학교"
+  ],
+  "apply": [
+   "진학어플라이(https://apply.jinhakapply.com/)"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10440751.html"
+  }
+ },
+ {
+  "id": "u145",
+  "name": "대구예술대학교",
+  "region": "경북",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.dgau.ac.kr/",
+  "guns": "가나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "대구예술대학교"
+  ],
+  "apply": [
+   "http://www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOjgwSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u146",
+  "name": "대구한의대학교",
+  "region": "경북",
+  "founder": "사립",
+  "admissionUrl": "https://www.dhu.ac.kr/admission/",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "대구한의대학교"
+  ],
+  "apply": [
+   "www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10160651.html"
+  }
+ },
+ {
+  "id": "u147",
+  "name": "대신대학교",
+  "region": "경북",
+  "founder": "사립",
+  "admissionUrl": "https://www.daeshin.ac.kr/html/02_admission/",
+  "guns": "다",
+  "open": "2027-01-04",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "대신대학교"
+  ],
+  "apply": [
+   "www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": ""
+  }
+ },
+ {
+  "id": "u148",
+  "name": "동국대학교(WISE)",
+  "region": "경북",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.dongguk.ac.kr/main",
+  "guns": "가다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "동국대학교(WISE)"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10540631.html"
+  }
+ },
+ {
+  "id": "u098",
+  "name": "동양대학교(영주·동두천)",
+  "region": "경북",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.dyu.ac.kr/",
+  "guns": "가나다",
+  "open": "2027-01-04T00:00",
+  "close": "2027-01-07T20:00",
+  "smart": [
+   "동양대학교"
+  ],
+  "apply": [
+   "www.jinhakapply.com / www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://haksa.dyu.ac.kr/manager/m_ibsi/ib_inweon/m_jeongsi_inweon.jsp?nyeondo=2026"
+  },
+  "regions": [
+   "경북",
+   "경기"
+  ]
+ },
+ {
+  "id": "u149",
+  "name": "신경주대학교",
+  "region": "경북",
+  "founder": "사립",
+  "admissionUrl": "https://sgu.ac.kr/admissions",
+  "guns": "가",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "신경주대학교"
+  ],
+  "apply": [
+   "www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOi9yV2FgYnJKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u150",
+  "name": "영남대학교",
+  "region": "경북",
+  "founder": "사립",
+  "admissionUrl": "https://enter.yu.ac.kr/page/main/index.php",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "영남대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOmJKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u152",
+  "name": "위덕대학교",
+  "region": "경북",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.uu.ac.kr/",
+  "guns": "나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "위덕대학교"
+  ],
+  "apply": [
+   "www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://portal.uu.ac.kr/ext/competition.jsp",
+   "2027": "https://portal.uu.ac.kr/ext/competition.jsp"
+  }
+ },
+ {
+  "id": "u154",
+  "name": "한동대학교",
+  "region": "경북",
+  "founder": "사립",
+  "admissionUrl": "https://admissions.handong.edu/",
+  "guns": "다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "한동대학교"
+  ],
+  "apply": [
+   "https://jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11570721.html"
+  }
+ },
+ {
+  "id": "u155",
+  "name": "경성대학교",
+  "region": "부산",
+  "founder": "사립",
+  "admissionUrl": "https://kscms.ks.ac.kr/ipsi/intro.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "경성대학교"
+  ],
+  "apply": [
+   "유웨이어플라이 (https://wwwsub.uwayapply.com/)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KJjlKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u156",
+  "name": "고신대학교",
+  "region": "부산",
+  "founder": "사립",
+  "admissionUrl": "https://www.kosin.ac.kr/dream/?ref=1",
+  "guns": "나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "고신대학교"
+  ],
+  "apply": [
+   "유웨이어플라이(www.uwayapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KVyUmYTlKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u157",
+  "name": "국립부경대학교",
+  "region": "부산",
+  "founder": "국공립",
+  "admissionUrl": "https://iphak.pknu.ac.kr/pknu/index.htm",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "국립부경대학교"
+  ],
+  "apply": [
+   "https://www.jinhakapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10720341.html"
+  }
+ },
+ {
+  "id": "u158",
+  "name": "국립한국해양대학교",
+  "region": "부산",
+  "founder": "국공립",
+  "admissionUrl": "https://www.kmou.ac.kr/ipsi/",
+  "guns": "가다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "국립한국해양대학교"
+  ],
+  "apply": [
+   "https:// www.kmou.ac.kr"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOmFNOUpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u159",
+  "name": "동명대학교",
+  "region": "부산",
+  "founder": "사립",
+  "admissionUrl": "https://www.tu.ac.kr/iphak/index.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "동명대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio30050611.html"
+  }
+ },
+ {
+  "id": "u210",
+  "name": "동서대학교",
+  "region": "부산",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.dongseo.ac.kr/ipsi/",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "동서대학교"
+  ],
+  "apply": [
+   "www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10570671.html"
+  }
+ },
+ {
+  "id": "u160",
+  "name": "동아대학교",
+  "region": "부산",
+  "founder": "사립",
+  "admissionUrl": "https://ent.donga.ac.kr/admission/html/main/intro.asp",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "동아대학교"
+  ],
+  "apply": [
+   "http://jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10591271.html"
+  }
+ },
+ {
+  "id": "u161",
+  "name": "동의대학교",
+  "region": "부산",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.deu.ac.kr/main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "동의대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOmBWSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u162",
+  "name": "부산가톨릭대학교",
+  "region": "부산",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.cup.ac.kr/ipsi/main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "부산가톨릭대학교"
+  ],
+  "apply": [
+   "https://www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10730521.html"
+  }
+ },
+ {
+  "id": "u164",
+  "name": "부산대학교",
+  "region": "부산",
+  "founder": "국공립",
+  "admissionUrl": "https://go.pusan.ac.kr/college_2016/main/main.asp",
+  "guns": "가나다",
+  "open": "2027-01-05T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "부산대학교"
+  ],
+  "apply": [
+   "https://apply.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio12100601.html"
+  },
+  "regions": [
+   "부산",
+   "경남"
+  ]
+ },
+ {
+  "id": "u163",
+  "name": "부산대학교(연제)",
+  "region": "부산",
+  "founder": "국공립",
+  "admissionUrl": "https://enter.bnue.ac.kr/home/main",
+  "guns": "나",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "부산교육대학교"
+  ],
+  "apply": [
+   "https://www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio20040261.html"
+  }
+ },
+ {
+  "id": "u165",
+  "name": "부산외국어대학교",
+  "region": "부산",
+  "founder": "사립",
+  "admissionUrl": "https://enter.bufs.ac.kr/",
+  "guns": "가나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "부산외국어대학교"
+  ],
+  "apply": [
+   "https://enter.bufs.ac.kr/"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10750461.html"
+  }
+ },
+ {
+  "id": "u166",
+  "name": "신라대학교",
+  "region": "부산",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.silla.ac.kr/ipsi/?pCode=main",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "신라대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11020571.html"
+  }
+ },
+ {
+  "id": "u167",
+  "name": "영산대학교",
+  "region": "부산",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.ysu.ac.kr/ipsi/Main.do",
+  "guns": "가다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "영산대학교"
+  ],
+  "apply": [
+   "www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio30100261.html"
+  },
+  "regions": [
+   "부산",
+   "경남"
+  ]
+ },
+ {
+  "id": "u168",
+  "name": "울산과학기술원",
+  "region": "울산",
+  "founder": "국공립",
+  "admissionUrl": "https://adm-u.unist.ac.kr/",
+  "guns": "",
+  "open": "",
+  "close": "",
+  "smart": [
+   "울산과학기술대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/SmZKMCYlVzpKXiUmOiZKLWZUZg=="
+  }
+ },
+ {
+  "id": "u169",
+  "name": "울산대학교",
+  "region": "울산",
+  "founder": "사립",
+  "admissionUrl": "https://www.ulsan.ac.kr/iphak/Main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "울산대학교"
+  ],
+  "apply": [
+   "유웨이어플라이 (https://www.uwayapply.com/)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KVzgmQzpKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u170",
+  "name": "가야대학교",
+  "region": "경남",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.kaya.ac.kr/Home/Main.mbz",
+  "guns": "다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "가야대학교"
+  ],
+  "apply": [
+   "https://www.jinhakapply.com / https://www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10010671.html"
+  }
+ },
+ {
+  "id": "u171",
+  "name": "경남대학교",
+  "region": "경남",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.kyungnam.ac.kr/sites/ipsi/index.do#close",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "경남대학교"
+  ],
+  "apply": [
+   "https://ipsi.kyungnam.ac.kr, http://www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10130531.html"
+  }
+ },
+ {
+  "id": "u172",
+  "name": "경상국립대학교",
+  "region": "경남",
+  "founder": "국공립",
+  "admissionUrl": "https://www.gnu.ac.kr/new/main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "경상국립대학교"
+  ],
+  "apply": [
+   "https://www.jinhakapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10170861.html"
+  }
+ },
+ {
+  "id": "u173",
+  "name": "국립창원대학교(창원·거창·남해)",
+  "region": "경남",
+  "founder": "국공립",
+  "admissionUrl": "https://www.changwon.ac.kr/ipsi/main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "국립창원대학교"
+  ],
+  "apply": [
+   "http://ipsi.changwon.ac.kr",
+   "https://ipsi.gc.ac.kr",
+   "https://ipsi.namhae.ac.kr"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11350571.html"
+  }
+ },
+ {
+  "id": "u174",
+  "name": "부산장신대학교",
+  "region": "경남",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.bpu.ac.kr/",
+  "guns": "가",
+  "open": "2027-01-04T10:00",
+  "close": "2027-01-07T21:00",
+  "smart": [
+   "부산장신대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": ""
+  }
+ },
+ {
+  "id": "u175",
+  "name": "인제대학교",
+  "region": "경남",
+  "founder": "사립",
+  "admissionUrl": "https://iphak.inje.ac.kr/",
+  "guns": "가다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "인제대학교"
+  ],
+  "apply": [
+   "https://iphak.inje.ac.kr 또는 https://wwwsub.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KYC9XJUpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u211",
+  "name": "진주교육대학교",
+  "region": "경남",
+  "founder": "국공립",
+  "admissionUrl": "https://www.cue.ac.kr/enter/Main.do",
+  "guns": "나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "진주교육대학교"
+  ],
+  "apply": [
+   "www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KYDpMSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u176",
+  "name": "창신대학교",
+  "region": "경남",
+  "founder": "사립",
+  "admissionUrl": "https://admission.cs.ac.kr/",
+  "guns": "가",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "창신대학교"
+  ],
+  "apply": [
+   "https://admission.cs.ac.kr/regular/receipt"
+  ],
+  "ratio": {
+   "2026": "https://ipsi.cs.ac.kr/ratio/2026/2.do"
+  }
+ },
+ {
+  "id": "u178",
+  "name": "광신대학교",
+  "region": "광주",
+  "founder": "사립",
+  "admissionUrl": "https://www.kwangshin.ac.kr/ipsi/index.do",
+  "guns": "가",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "광신대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": ""
+  }
+ },
+ {
+  "id": "u179",
+  "name": "광주과학기술원",
+  "region": "광주",
+  "founder": "국공립",
+  "admissionUrl": "https://www.gist.ac.kr/uadm/main.html",
+  "guns": "",
+  "open": "",
+  "close": "",
+  "smart": [
+   "광주과학기술원"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/SmZKbzBlbyZlbyVlb3JlSl4lJjomSi1mVGY="
+  }
+ },
+ {
+  "id": "u180",
+  "name": "광주교육대학교",
+  "region": "광주",
+  "founder": "국공립",
+  "admissionUrl": "https://entrance.gnue.ac.kr/",
+  "guns": "나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "광주교육대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KYDY6L3JXOE45SnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u181",
+  "name": "광주대학교",
+  "region": "광주",
+  "founder": "사립",
+  "admissionUrl": "https://iphak.gwangju.ac.kr/",
+  "guns": "가다",
+  "open": "2027-01-04T00:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "광주대학교"
+  ],
+  "apply": [
+   "www.gwangju.ac.kr"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOi9yVzhOckpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u182",
+  "name": "광주여자대학교",
+  "region": "광주",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.kwu.ac.kr/index.do",
+  "guns": "가나",
+  "open": "2027-01-04T00:00",
+  "close": "2027-01-07T20:00",
+  "smart": [
+   "광주여자대학교"
+  ],
+  "apply": [
+   "유웨이어플라이(www.uwayapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOk45SnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u183",
+  "name": "남부대학교",
+  "region": "광주",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.nambu.ac.kr/ipsi/index.do",
+  "guns": "가나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "남부대학교"
+  ],
+  "apply": [
+   "유웨이어플라이(https://www.uwayapply.com/)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOkJNOFdKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u184",
+  "name": "송원대학교",
+  "region": "광주",
+  "founder": "사립",
+  "admissionUrl": "https://iphak.songwon.ac.kr/",
+  "guns": "가나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "송원대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com(인터넷"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KV2FOcldhJkpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u185",
+  "name": "전남대학교",
+  "region": "광주",
+  "founder": "국공립",
+  "admissionUrl": "https://admission.jnu.ac.kr/indexMain.aspx",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "전남대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOlcvSnJXOi9KLWZUZg=="
+  },
+  "regions": [
+   "광주",
+   "전남"
+  ]
+ },
+ {
+  "id": "u186",
+  "name": "조선대학교",
+  "region": "광주",
+  "founder": "사립",
+  "admissionUrl": "https://i.chosun.ac.kr/main",
+  "guns": "가나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "조선대학교"
+  ],
+  "apply": [
+   "http://jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11300511.html"
+  }
+ },
+ {
+  "id": "u187",
+  "name": "호남대학교",
+  "region": "광주",
+  "founder": "사립",
+  "admissionUrl": "https://enter.honam.ac.kr/",
+  "guns": "나",
+  "open": "2027-01-04T00:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "호남대학교"
+  ],
+  "apply": [
+   "https://apply.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11690581.html"
+  }
+ },
+ {
+  "id": "u188",
+  "name": "호남신학대학교",
+  "region": "광주",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.htus.ac.kr/",
+  "guns": "가",
+  "open": "2027-01-04T00:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "호남신학대학교"
+  ],
+  "apply": [
+   "http://www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": ""
+  }
+ },
+ {
+  "id": "u190",
+  "name": "국립목포대학교",
+  "region": "전남",
+  "founder": "국공립",
+  "admissionUrl": "https://ipsi.mokpo.ac.kr/ipsi/index.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "국립목포대학교"
+  ],
+  "apply": [
+   "https://apply.jinhakapply.com/Notice/1069027/A"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10690221.html"
+  }
+ },
+ {
+  "id": "u191",
+  "name": "국립목포해양대학교",
+  "region": "전남",
+  "founder": "국공립",
+  "admissionUrl": "https://www.mmu.ac.kr/admission",
+  "guns": "가",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "국립목포해양대학교"
+  ],
+  "apply": [
+   "https://www.jinhakapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10700481.html"
+  }
+ },
+ {
+  "id": "u192",
+  "name": "국립순천대학교",
+  "region": "전남",
+  "founder": "국공립",
+  "admissionUrl": "https://www.scnu.ac.kr/iphak/main.do",
+  "guns": "가다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T21:00",
+  "smart": [
+   "국립순천대학교"
+  ],
+  "apply": [
+   "https://apply.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10990431.html"
+  }
+ },
+ {
+  "id": "u193",
+  "name": "동신대학교",
+  "region": "전남",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.dsu.ac.kr/ipsi/",
+  "guns": "가다",
+  "open": "2027-01-04T00:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "동신대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOlclfCZyV2FWSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u194",
+  "name": "목포가톨릭대학교",
+  "region": "전남",
+  "founder": "사립",
+  "admissionUrl": "https://www.mcu.ac.kr/ipsi/",
+  "guns": "가",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "목포가톨릭대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOkxNSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u196",
+  "name": "초당대학교",
+  "region": "전남",
+  "founder": "사립",
+  "admissionUrl": "https://admission.cdu.ac.kr/index.do",
+  "guns": "다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "초당대학교"
+  ],
+  "apply": [
+   "www.uwayapply.com(유웨이)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5Kclc4VmF8TEpyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u197",
+  "name": "한국에너지공과대학교",
+  "region": "전남",
+  "founder": "국공립",
+  "admissionUrl": "https://admission.kentech.ac.kr/ipsi",
+  "guns": "",
+  "open": "",
+  "close": "",
+  "smart": [
+   "한국에너지공과대학교(KENTECH)"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/SmZKfExgMFdgOUpeJSY6JkotZlRm"
+  }
+ },
+ {
+  "id": "u198",
+  "name": "국립군산대학교",
+  "region": "전북",
+  "founder": "국공립",
+  "admissionUrl": "https://www.kunsan.ac.kr/iphak/index.kunsan",
+  "guns": "가다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T20:00",
+  "smart": [
+   "국립군산대학교"
+  ],
+  "apply": [
+   "http://www.kunsan.ac.kr/iphak, http://www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10350551.html"
+  }
+ },
+ {
+  "id": "u199",
+  "name": "예수대학교",
+  "region": "전북",
+  "founder": "사립",
+  "admissionUrl": "https://www.jesus.ac.kr/enter/index.php",
+  "guns": "다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "예수대학교"
+  ],
+  "apply": [
+   "유웨이어플라이(www.uwayapply.com)"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOmlNSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u109",
+  "name": "예원예술대학교(임실·양주)",
+  "region": "전북",
+  "founder": "사립",
+  "admissionUrl": "https://admission.yewon.ac.kr/main/",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "예원예술대학교"
+  ],
+  "apply": [
+   "https://www.jinhakapply.com"
+  ],
+  "ratio": {
+   "2026": ""
+  },
+  "regions": [
+   "전북",
+   "경기"
+  ]
+ },
+ {
+  "id": "u043",
+  "name": "우석대학교(전주·진천)",
+  "region": "전북",
+  "founder": "사립",
+  "admissionUrl": "https://enter.woosuk.ac.kr/main/",
+  "guns": "나",
+  "open": "2027-01-04",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "우석대학교"
+  ],
+  "apply": [
+   "https://apply.jinhakapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11150551.html"
+  },
+  "regions": [
+   "전북",
+   "충북"
+  ]
+ },
+ {
+  "id": "u200",
+  "name": "원광대학교",
+  "region": "전북",
+  "founder": "사립",
+  "admissionUrl": "https://ipsi.wku.ac.kr/main.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "원광대학교"
+  ],
+  "apply": [
+   "https://ipsi.wku.ac.kr/, www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5Kclc4TjlXYU5Kclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u201",
+  "name": "전북대학교",
+  "region": "전북",
+  "founder": "국공립",
+  "admissionUrl": "https://enter.jbnu.ac.kr/main.do",
+  "guns": "가나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T19:00",
+  "smart": [
+   "전북대학교"
+  ],
+  "apply": [
+   "http://enter.jbnu.ac.kr, www.jinhakapply.com, www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOldCL0pyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u202",
+  "name": "전주교육대학교",
+  "region": "전북",
+  "founder": "국공립",
+  "admissionUrl": "https://www.jnue.kr/portal/enter/main/main.do",
+  "guns": "나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T17:00",
+  "smart": [
+   "전주교육대학교"
+  ],
+  "apply": [
+   "www.uwayapply.co.kr"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KYDpXL0pyVzovSi1mVGY="
+  }
+ },
+ {
+  "id": "u203",
+  "name": "전주대학교",
+  "region": "전북",
+  "founder": "사립",
+  "admissionUrl": "https://iphak.jj.ac.kr/iphak/index.do",
+  "guns": "가나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "전주대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOi9XYWAvSnJXOi9KLWZUZg=="
+  }
+ },
+ {
+  "id": "u204",
+  "name": "한일장신대학교",
+  "region": "전북",
+  "founder": "사립",
+  "admissionUrl": "https://www.hanil.ac.kr/portal/default/main/main.do",
+  "guns": "나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "한일장신대학교"
+  ],
+  "apply": [
+   "www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KQyVXOHxKclc6L0otZlRm"
+  }
+ },
+ {
+  "id": "u205",
+  "name": "호원대학교",
+  "region": "전북",
+  "founder": "사립",
+  "admissionUrl": "https://www.howon.ac.kr/web/_admission/",
+  "guns": "가나",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "호원대학교"
+  ],
+  "apply": [],
+  "ratio": {
+   "2026": ""
+  }
+ },
+ {
+  "id": "u206",
+  "name": "제주국제대학교",
+  "region": "제주",
+  "founder": "사립",
+  "admissionUrl": "https://apply.jeju.ac.kr/",
+  "guns": "가",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "제주국제대학교"
+  ],
+  "apply": [
+   "http://www.uwayapply.com/"
+  ],
+  "ratio": {
+   "2026": ""
+  }
+ },
+ {
+  "id": "u207",
+  "name": "제주대학교",
+  "region": "제주",
+  "founder": "국공립",
+  "admissionUrl": "https://ibsi.jejunu.ac.kr/",
+  "guns": "나다",
+  "open": "2027-01-04T09:00",
+  "close": "2027-01-07T18:00",
+  "smart": [
+   "제주대학교"
+  ],
+  "apply": [
+   "https://www.uwayapply.com"
+  ],
+  "ratio": {
+   "2026": "https://ratio.uwayapply.com/Sl5KOlc6L2AvSnJXOi9KLWZUZg=="
+  }
+ }
+]

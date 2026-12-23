@@ -1,0 +1,73 @@
+name: collect-and-deploy
+
+on:
+  # 예약 실행은 꺼 두었다. 접수 기간(2027. 1. 4.~1. 8.)에 쓰려면 아래 네 줄 앞의 "# "를 지우고, 기간이 끝나면 다시 붙인다.
+  # schedule:
+  #   - cron: "10,40 22-23 3-6 1 *"     # 한국 시각 1. 4.~1. 7. 07:10~08:40
+  #   - cron: "10,40 0-15 4-7 1 *"      # 한국 시각 1. 4.~1. 8. 09:10~00:40
+  #   - cron: "10 0-3 8 1 *"            # 한국 시각 1. 8. 09:10~12:10
+  workflow_dispatch:                  # feed.cmd 가 자료를 보낸 뒤 실행한다
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 게시된 화면에서 직전 값을 받아 이어 쓴다(저장소에 커밋하지 않는다)
+      - name: Restore previous state
+        env:
+          SITE: ${{ format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
+        run: |
+          mkdir -p data
+          for f in latest.json history.json; do
+            code=$(curl -sS -o "data/$f" -w "%{http_code}" "$SITE/state/$f?t=$(date +%s)" || true)
+            if [ "$code" != "200" ]; then echo "no previous $f ($code)"; rm -f "data/$f"; fi
+          done
+
+      # 진학어플라이는 해외 접속을 막으므로 국내 PC가 보낸 자료(jinhak-feed 브랜치)를 합친다.
+      # 유웨이어플라이는 settings.json 에서 수집을 켠 때에만 연다.
+      - name: Collect and merge
+        env:
+          FEED: ${{ format('https://raw.githubusercontent.com/{0}/jinhak-feed/feed.json', github.repository) }}
+        run: python -X utf8 collect.py --host uway --feed "$FEED" --no-snapshot
+
+      - name: Build
+        run: python -X utf8 build.py
+
+      - name: Keep this run
+        uses: actions/upload-artifact@v4
+        with:
+          name: snapshot-${{ github.run_id }}
+          path: data/latest.json
+          retention-days: 90
+          compression-level: 9
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,9 @@
+{
+  "year": 2027,
+  "season": "정시",
+  "hosts": {
+    "addon.jinhakapply.com": { "name": "진학어플라이", "collect": true, "gap": 1.2, "workers": 2 },
+    "ratio.uwayapply.com": { "name": "유웨이어플라이", "collect": false, "gap": 2.0, "workers": 2 },
+    "*": { "name": "대학 누리집", "collect": true, "gap": 0.5, "workers": 3 }
+  }
+}
