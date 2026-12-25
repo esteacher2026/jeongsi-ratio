@@ -213,6 +213,7 @@ const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;
 const N = v => v == null ? "" : Number(v).toLocaleString("ko-KR");
 const AQ = (a, q) => a == null ? (q == null ? "" : "모집 " + N(q)) : N(a) + "/" + N(q);
 const R = v => v == null ? "" : v >= 100 ? v.toFixed(1) : v.toFixed(2);
+const OR = (u, v) => v == null && u.L && u.ps === 2 ? "–" : R(v);      /* 대입정보포털 입시결과를 전년도 값으로 쓰는 대학에서 경쟁률을 공시하지 않은 모집단위 */
 const ZONES = [["충청권",["충남","대전","세종","충북"]],["수도권",["서울","경기","인천"]],["강원·제주",["강원","제주"]],["영남권",["대구","경북","부산","울산","경남"]],["호남권",["광주","전남","전북"]]];
 const ZONE = {}; ZONES.forEach(([z, a]) => a.forEach(r => ZONE[r] = z));
 const ORDER = ZONES.flatMap(z => z[1]);
@@ -248,7 +249,7 @@ function ready(data){
   for(const u of D.U){
     u.by = {};
     for(const t of u.t || []){
-      if(u.L || !t[0] || !t[5]) continue;                 /* 모집인원이 정해지지 않은 전형은 군 합계에 넣지 않는다 */
+      if(u.L || !t[0] || !t[5] || t[6] == null) continue;  /* 모집인원이 정해지지 않은 전형과 지원인원이 없는 자료는 군 합계에 넣지 않는다 */
       const b = u.by[t[0]] = u.by[t[0]] || {q:0, a:0};
       b.q += t[5]; b.a += t[6] || 0; b.r = b.a / b.q;
     }
@@ -359,7 +360,7 @@ function more(u){
   const info = [];
   if(u.a) info.push(`<span>${when(u.a)} 기준${u.x ? "(최종)" : ""}</span>`);
   if(u.w && !u.x) info.push(`<span>경쟁률 공개 ${u.w[0] === "T" ? "마감일 " + u.w.slice(1) : when(D.y + "-" + u.w)}까지</span>`);
-  if(u.ps) info.push(`<span>전년도 값은 대입정보포털(어디가) 입시결과</span>`);
+  if(u.ps) info.push(`<span>전년도 값은 대입정보포털(어디가) 입시결과${u.ps === 2 ? `이며, 경쟁률 미공시 모집단위${u.L ? "(–)" : ""}는 합계 경쟁률 산출에서 제외` : ""}</span>`);
   if(u.o && u.c && !u.x) info.push(`<span>접수 ${when(u.o)} ~ ${when(u.c)}</span>`);
   const link = [];
   for(const [n, l] of Array.isArray(u.l) ? u.l : u.l ? [["", u.l]] : [])
@@ -377,11 +378,11 @@ function more(u){
     const c = u.L ? [t[9], t[10], t[11]] : [t[5], t[6], t[7]];
     const sub = [t[1] === 2 ? "정원 외" : "", t[2], t[4]].filter(Boolean).join(" · ");
     h += `<button class="type" data-t="${key}" aria-expanded="${open}"${E.length ? "" : " disabled"}><span class="t">${t[0] ? `<em>${t[0]}군</em>` : ""}${esc(t[3])}${sub ? `<small>${esc(sub)}</small>` : ""}</span>
-<span class="c q1 n">${N(c[0])}</span><span class="c n">${pair(c[1], c[0])}</span><span class="c n">${R(c[2])}</span>${u.L ? "" : `<span class="c o n">${t[11] != null ? R(t[11]) : ""}</span>`}<span class="mk"></span></button>`;
+<span class="c q1 n">${N(c[0])}</span><span class="c n">${pair(c[1], c[0])}</span><span class="c n">${OR(u, c[2])}</span>${u.L ? "" : `<span class="c o n">${t[11] != null ? R(t[11]) : ""}</span>`}<span class="mk"></span></button>`;
     if(open) h += E.map(e => {
       const v = u.L ? [e[7], e[8], e[9]] : [e[3], e[4], e[5]], both = u.L ? e[11] : e[6] === 1;
       const q = u.L ? (both ? "공동 " : "") + N(v[0]) : quota(e);
-      return `<div class="unit"><span class="u">${e[1] ? `<small>${esc(e[1])}</small>` : ""}${esc(e[2])}</span><span class="c q1 n">${q}</span><span class="c n">${pair(v[1], q)}</span><span class="c n ${both ? "o" : "r"}">${R(v[2])}</span>${u.L ? "" : `<span class="c o n">${past(e, 7)}</span>`}<span class="x"></span></div>`; }).join("");
+      return `<div class="unit"><span class="u">${e[1] ? `<small>${esc(e[1])}</small>` : ""}${esc(e[2])}</span><span class="c q1 n">${q}</span><span class="c n">${pair(v[1], q)}</span><span class="c n ${both ? "o" : "r"}">${OR(u, v[2])}</span>${u.L ? "" : `<span class="c o n">${past(e, 7)}</span>`}<span class="x"></span></div>`; }).join("");
   }
   return h + "</div>";
 }
@@ -404,11 +405,11 @@ function units(){
   const show = L.slice(0, S.n);
   return `<p class="sum n">${live ? "" : before() + " "}모집단위 ${N(L.length)}개</p><div class="uh"><span>모집단위</span><span>모집</span><span>지원</span><span>경쟁률</span>${live ? "<span>전년도 최종</span>" : ""}</div>` +
     show.map(x => {
-      const {u, e, t} = x, [q, a, r, both] = main(x), o = live && e[9] != null;
+      const {u, e, t} = x, [q, a, r, both] = main(x), o = live && e[9] != null, rr = live ? R(r) : OR(u, r);
       const qs = live && !u.L ? quota(e) : (both ? "공동 " : "") + N(q), aq = a == null ? (q == null ? "" : "모집 " + qs) : N(a) + "/" + qs;
       return `<div class="ur"><span class="u"><b>${esc(e[2])}</b><i>${esc(u.n)} · ${t[0] ? t[0] + "군 · " : ""}${esc(t[3])}</i></span>
-<span class="c n">${qs}</span><span class="c n">${N(a)}</span><span class="c r n">${R(r)}</span>${live ? `<span class="c o n">${past(e, 7)}</span>` : ""}
-<span class="mr n">${r != null ? `<b>${R(r)}</b>` : ""}${aq ? `<small>${aq}</small>` : ""}${o ? `<small>전년도 ${e[10] ? e[10] + "군 " : ""}${R(e[9])}</small>` : ""}</span></div>`; }).join("") +
+<span class="c n">${qs}</span><span class="c n">${N(a)}</span><span class="c r n">${rr}</span>${live ? `<span class="c o n">${past(e, 7)}</span>` : ""}
+<span class="mr n">${rr ? `<b>${rr}</b>` : ""}${aq ? `<small>${aq}</small>` : ""}${o ? `<small>전년도 ${e[10] ? e[10] + "군 " : ""}${R(e[9])}</small>` : ""}</span></div>`; }).join("") +
     (L.length > show.length ? '<div id="tail" style="height:60px"></div>' : "");
 }
 const before = () => `${D.y - 1}학년도 최종 경쟁률. 원서접수가 시작되면 ${D.y}학년도 경쟁률로 바뀜.`;

@@ -226,14 +226,16 @@ def pack(uni, rec, old, year, conf):
         by = {}
         for x in old["types"]:
             if x["gun"] and x["quota"]:                          # 모집인원이 정해지지 않은 전형은 군 합계에 넣지 않는다
-                g = by.setdefault(x["gun"], [0, 0, True])
+                g = by.setdefault(x["gun"], [0, 0, 0, True])
                 known = x["app"] is not None                     # 어디가 입시결과에서 온 대학은 지원인원이 없다
+                n = x["quota"] if known else 0 if x["ratio"] is None else x.get("base", x["quota"])      # 경쟁률을 공시한 모집단위의 모집인원
                 g[0] += x["quota"]
-                g[1] += x["app"] if known else (x["ratio"] or 0) * x["quota"]
-                g[2] = g[2] and known
-        d["pg"] = {g: [q, a if known else None, page.divide(a, q)] for g, (q, a, known) in by.items()}
-        if old["src"] == "adiga":
-            d["ps"] = 1
+                g[1] += x["app"] if known else (x["ratio"] or 0) * n
+                g[2] += n
+                g[3] = g[3] and known
+        d["pg"] = {g: [q, a if known else None, page.divide(a, n)] for g, (q, a, n, known) in by.items()}
+        if old["src"] == "adiga":                                # 2는 경쟁률을 공시하지 않은 모집단위가 있는 대학
+            d["ps"] = 2 if any(u["ratio"] is None for u in old["units"]) else 1
     has = bool(rec and rec.get("types") and rec["status"] in ("ok", "stale"))
     d["s"] = rec["status"] if rec else "none"
     if not has:
